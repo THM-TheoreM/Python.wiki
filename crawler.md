@@ -162,8 +162,6 @@ Sub accepts three arguments: pattern, string and string. Sub replaces the patter
 
 ## example
 
-### meituan
-
 - [meituan](https://github.com/THM-TheoreM/Python/blob/library/crawler/example/meituan/meituan.py)
 
 - [trainstation](https://github.com/THM-TheoreM/Python/blob/library/crawler/example/trainstation/trainstation.py)
