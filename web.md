@@ -14,11 +14,6 @@ django（被解放的姜戈）是一个开源的基于python的web应用框架�
 
 ```
 $ pip install django
-
-$ python
-
-> import django
-> django.get_version()
 ```
 
 ### 学习资料
