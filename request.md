@@ -1,10 +1,8 @@
 ## line
 
-
 Line has three parts: method, path and http/version number.
 
 ### method
-
 
 - get
 
@@ -44,7 +42,6 @@ The patch method applies partial modifications to a resource.
 
 ### path
 
-
 ### http/version number
 
 - http/1.1
@@ -54,7 +51,6 @@ The patch method applies partial modifications to a resource.
 ## header
 
 ## body
-
 
 ## reference
 
