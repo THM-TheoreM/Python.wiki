@@ -30,12 +30,6 @@ There are many crawler modules, such as scrapy and pyspider. However, in this pr
 
 - [example](https://github.com/THM-TheoreM/Python/wiki/crawler#example)
 
-  - [meituan](https://github.com/THM-TheoreM/Python/wiki/crawler#meituan)
-
-  - [trainstation](https://github.com/THM-TheoreM/Python/wiki/crawler#trainstation)
-
-  - [friends](https://github.com/THM-TheoreM/Python/wiki/crawler#friends)
-
 ## notation
 
 - `crawler` illustrates our project name instead of the crawler concept.
@@ -170,12 +164,8 @@ Sub accepts three arguments: pattern, string and string. Sub replaces the patter
 
 ### meituan
 
-- [meituan.py](https://github.com/THM-TheoreM/Python/blob/library/crawler/example/meituan/meituan.py)
+- [meituan](https://github.com/THM-TheoreM/Python/blob/library/crawler/example/meituan/meituan.py)
 
-### trainstation
+- [trainstation](https://github.com/THM-TheoreM/Python/blob/library/crawler/example/trainstation/trainstation.py)
 
-- [trainstation.py](https://github.com/THM-TheoreM/Python/blob/library/crawler/example/trainstation/trainstation.py)
-
-### friends
-
-- [friends.py](https://github.com/THM-TheoreM/Python/blob/library/crawler/example/friends/friends.py)
+- [friends](https://github.com/THM-TheoreM/Python/blob/library/crawler/example/friends/friends.py)
