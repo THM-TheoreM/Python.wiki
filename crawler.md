@@ -146,11 +146,11 @@ Findall and search are two powerful weapons in re module. Findall can find all d
 
 - findall
 
-To use this function, the first thing we should know is that its return value is a list. And you can read [git_repo_name.py](https://github.com/THM-TheoreM/Python/blob/library/crawler/re%20module/get/git_repo_name.py) for further information.
+To use this function, the first thing we should know is that its return value is a list. And you can read [git repo name](https://github.com/THM-TheoreM/Python/wiki/git-repo-name) for further information.
 
 - search
 
-You can replace the findall in [git_repo_name.py](https://github.com/THM-TheoreM/Python/blob/library/crawler/re%20module/get/git_repo_name.py) like this:
+You can replace the findall in [git repo name](https://github.com/THM-TheoreM/Python/wiki/git-repo-name) like this:
 
 ``` python
  pattern = re.compile('itemprop="name codeRepository">(.*?)</a>.*?<p>(.*?)</p>',re.S) 
@@ -164,7 +164,7 @@ Try to get the answer: what is `content.group(0)`?
 
 - sub
 
-Sub accepts three arguments: pattern, string and string. Sub replaces the pattern with the second string, and returns the changed third string. You can find an example in [no_blue_movie.py](https://github.com/THM-TheoreM/Python/blob/library/crawler/re%20module/manipulate/no_blue_movie.py).  
+Sub accepts three arguments: pattern, string and string. Sub replaces the pattern with the second string, and returns the changed third string. You can find an example in [no blue movie](https://github.com/THM-TheoreM/Python/wiki/no-blue-movie).  
 
 ## example
 
