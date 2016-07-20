@@ -1,10 +1,9 @@
-
-- [python]()
+- [python](https://github.com/THM-TheoreM/Python/wiki/python)
 
 - library
 
-  - [data]()
+  - [data](https://github.com/THM-TheoreM/Python/wiki/data)
 
-  - [web]()
+  - [web](https://github.com/THM-TheoreM/Python/wiki/web)
 
   - [crawler]()
