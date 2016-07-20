@@ -74,13 +74,13 @@ In addition, this chapter refers to [Requests: HTTP for Humans](http://www.pytho
 
 ### get method
 
-- [basic](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/get%20method/basic.py)
+- [basic](https://github.com/THM-TheoreM/Python/wiki/get-method#basic)
 
-- [query string parameters](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/get%20method/params.py)
+- [query string parameters](https://github.com/THM-TheoreM/Python/wiki/get-method#query-string-parameters)
 
-- [custom headers](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/get%20method/headers.py)
+- [custom headers](https://github.com/THM-TheoreM/Python/wiki/get-method#custom-headers)
 
-- [cookies](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/get%20method/cookies.py)
+- [cookies](https://github.com/THM-TheoreM/Python/wiki/get-method#cookies)
 
 ### post method
 
