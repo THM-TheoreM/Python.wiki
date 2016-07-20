@@ -1,10 +1,10 @@
-line
-----
+## line
+
 
 Line has three parts: method, path and http/version number.
 
-method
-~~~~~~
+### method
+
 
 - get
 
@@ -42,24 +42,22 @@ The connect method converts the request connection to a transparent tcp/ip tunne
 
 The patch method applies partial modifications to a resource.
 
-path
-~~~~
+### path
 
-http/version number
-~~~~~~~~~~~~~~~~~~~
+
+### http/version number
+
 - http/1.1
 
 - http/2
 
-header
-------
+## header
 
-body
-----
+## body
 
-reference
----------
 
-- `Hypertext Transfer Protocol <https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol>`_.
+## reference
 
-- `List of HTTP header fields <https://en.wikipedia.org/wiki/List_of_HTTP_header_fields>`_.
+- [Hypertext Transfer Protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
+
+- [List of HTTP header fields](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields)
