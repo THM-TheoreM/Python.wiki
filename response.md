@@ -1,14 +1,11 @@
-line
-----
+## line
 
 Line has two parts: http/version number, status code, message.
 
-http/version number
-~~~~~~~~~~~~~~~~~~~
-Refer to `request.rst <https://github.com/THM-TheoreM/creeper/blob/master/http%20request/request.rst#line>`_.
+### http/version number
+Refer to [request](https://github.com/THM-TheoreM/Python/wiki/request)
 
-status code
-~~~~~~~~~~~
+### status code
 
 - 1XX: informational
 
@@ -20,8 +17,7 @@ status code
 
 - 5XX: server error
 
-message
-~~~~~~~
+### message
 
 We list some normal messages.
 
@@ -41,13 +37,10 @@ We list some normal messages.
 
 - 503 Server Unavailable
 
-header
-------
+## header
 
-body
-----
+## body
 
-reference
----------
+## reference
 
-- `List of HTTP status codes <https://en.wikipedia.org/wiki/List_of_HTTP_status_codes>`_.
+- [List of HTTP status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
