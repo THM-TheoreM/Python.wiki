@@ -126,7 +126,7 @@ Try to figure out the difference between two codes.
 
 - [status_code](https://github.com/THM-TheoreM/Python/wiki/response-class#status_code)
 
-- [headers]https://github.com/THM-TheoreM/Python/wiki/response-class#headers)
+- [headers](https://github.com/THM-TheoreM/Python/wiki/response-class#headers)
 
 - [text](https://github.com/THM-TheoreM/Python/wiki/response-class#text)
 
