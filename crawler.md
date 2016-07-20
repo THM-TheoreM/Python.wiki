@@ -84,15 +84,15 @@ In addition, this chapter refers to [Requests: HTTP for Humans](http://www.pytho
 
 ### post method
 
-- [basic](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/post%20method/basic.py)
+- [basic](https://github.com/THM-TheoreM/Python/wiki/post-method#basic)
 
-- [data](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/post%20method/data.py)
+- [data](https://github.com/THM-TheoreM/Python/wiki/post-method#data)
 
-- [code](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/post%20method/code.py)
+- [code](https://github.com/THM-TheoreM/Python/wiki/post-method#code)
 
-- [file](https://github.com/THM-TheoreM/Python/tree/library/crawler/request%20module/post%20method/file)
+- [file](https://github.com/THM-TheoreM/Python/wiki/post-method#file)
 
-- [json](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/post%20method/jso_n.py)
+- [json](https://github.com/THM-TheoreM/Python/wiki/post-method#json)
 
 ### session
 
