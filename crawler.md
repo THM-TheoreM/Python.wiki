@@ -162,8 +162,17 @@ Sub accepts three arguments: pattern, string and string. Sub replaces the patter
 
 ## example
 
-- [meituan](https://github.com/THM-TheoreM/Python/blob/library/crawler/example/meituan/meituan.py)
+- [meituan](https://github.com/THM-TheoreM/Python/wiki/meituan)
 
-- [trainstation](https://github.com/THM-TheoreM/Python/blob/library/crawler/example/trainstation/trainstation.py)
+- [friends](https://github.com/THM-TheoreM/Python/wiki/friends)
 
-- [friends](https://github.com/THM-TheoreM/Python/blob/library/crawler/example/friends/friends.py)
+- trainstation
+
+  - [code]()
+
+  - [vertex]()
+
+  - [edge]()
+
+  - [other]()
+
