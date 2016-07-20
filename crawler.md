@@ -120,21 +120,21 @@ Try to figure out the difference between two codes.
 
 `Requests` is cored on the response class. Below are the members in it.
 
-- [url](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/response%20class/url.py)
+- [url](https://github.com/THM-TheoreM/Python/wiki/response-class#url)
 
-- [requst.headers](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/response%20class/request_headers.py)
+- [requst.headers](https://github.com/THM-TheoreM/Python/wiki/response-class#requestheaders)
 
-- [status_code](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/response%20class/status_code.py)
+- [status_code](https://github.com/THM-TheoreM/Python/wiki/response-class#status_code)
 
-- [headers](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/response%20class/headers.py)
+- [headers]https://github.com/THM-TheoreM/Python/wiki/response-class#headers)
 
-- [text](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/response%20class/text.py)
+- [text](https://github.com/THM-TheoreM/Python/wiki/response-class#text)
 
-- [history](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/response%20class/history.py)
+- [history](https://github.com/THM-TheoreM/Python/wiki/response-class#history)
 
-- [cookies](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/response%20class/cookies.py)
+- [cookies](https://github.com/THM-TheoreM/Python/wiki/response-class#cookies)
 
-- [encoding](https://github.com/THM-TheoreM/Python/blob/library/crawler/request%20module/response%20class/encoding.py)
+- [encoding](https://github.com/THM-TheoreM/Python/wiki/response-class#encoding)
 
 ## re module
 
