@@ -168,11 +168,10 @@ Sub accepts three arguments: pattern, string and string. Sub replaces the patter
 
 - trainstation
 
-  - [code]()
+  - [code](https://github.com/THM-TheoreM/Python/wiki/code)
 
-  - [vertex]()
+  - [vertex](https://github.com/THM-TheoreM/Python/wiki/vertex)
 
-  - [edge]()
+  - [edge](https://github.com/THM-TheoreM/Python/wiki/edge)
 
-  - [other]()
-
+  - [other](https://github.com/THM-TheoreM/Python/wiki/other)
