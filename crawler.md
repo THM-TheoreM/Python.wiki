@@ -56,11 +56,11 @@ In this chapter, we discuss these concepts in detail.
 
 ### request
 
-Due to space, see [request.rst](https://github.com/THM-TheoreM/Python/blob/library/crawler/http%20request/request.rst).
+Due to space, see [request](https://github.com/THM-TheoreM/Python/wiki/request).
 
 ### response
 
-Due to space, see [response.rst](https://github.com/THM-TheoreM/Python/blob/library/crawler/http%20request/response.rst).
+Due to space, see [response](https://github.com/THM-TheoreM/Python/wiki/response).
 
 ### session and cookie
 
