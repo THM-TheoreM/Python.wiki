@@ -20,11 +20,17 @@ sdk是software development kit的缩写，中文名叫软件开发工具。我�
 
 ## 目录
 
-- [github](https://github.com/THM-TheoreM/Data/tree/DataAPI/github)
+- [github](https://developer.github.com)
 
-- [stackexchange](https://github.com/THM-TheoreM/Data/tree/DataAPI/stackexchange)
+- [stackexchange](https://api.stackexchange.com)
 
-- [lol](https://github.com/THM-TheoreM/Data/tree/DataAPI/lol)
+- [lol](http://lol.qq.com)
+
+  - [官方API](https://developer.riotgames.com/api/methods)
+
+  - [带玩游戏平台](http://www.games-cube.com)
+
+  - [诺云论坛](http://www.apilol.com)
 
 - [豆瓣](https://github.com/THM-TheoreM/Data/tree/DataAPI/douban)
 
