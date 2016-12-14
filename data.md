@@ -56,6 +56,8 @@ $ pip install numpy
 
 - [NumPy：操作和处理数据](http://scipy-lectures.cn/intro/numpy/index.html)
 
+- [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)
+
 ## scipy
 
 ### 介绍
