@@ -60,7 +60,7 @@ $ pip install numpy
 
 - [NumPy：操作和处理数据](http://scipy-lectures.cn/intro/numpy/index.html)
 
-- [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)
+- [NumPy-快速处理数据](http://old.sebug.net/paper/books/scipydoc/numpy_intro.html)
 
 ## scipy
 
@@ -79,6 +79,8 @@ scipy用于数值处理，统计计算等
 ### 学习资料
 
 - [scipy：高端科学计算](http://blog.csdn.net/lwfcgz/article/details/23290623)
+
+- [SciPy-数值计算库](http://old.sebug.net/paper/books/scipydoc/scipy_intro.html)
 
 ## matplotlib
 
@@ -99,6 +101,8 @@ $ pip install matplotlib
 ### 学习资料
 
 - [Matplotlib：绘图](http://scipy-lectures.cn/intro/matplotlib/matplotlib.html)
+
+- [matplotlib-绘制精美的图表](http://old.sebug.net/paper/books/scipydoc/matplotlib_intro.html)
 
 ## scikit-learn
 
