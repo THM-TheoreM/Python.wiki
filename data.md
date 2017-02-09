@@ -143,3 +143,21 @@ $ pip install pillow
 ### 学习资料
 
 - [廖雪峰](http://www.liaoxuefeng.com/wiki/001374738125095c955c1e6d8bb493182103fac9270762a000/00140767171357714f87a053a824ffd811d98a83b58ec13000)
+
+## opencv
+
+### 介绍
+
+opencv用于视频，图像处理
+
+- [官网](http://opencv.org)
+
+- [官方github](https://github.com/opencv/opencv)
+
+### 学习资料
+
+- [python英文文档](http://opencv-python-tutroals.readthedocs.io/en/latest)
+
+- [中文文档](http://www.opencv.org.cn/opencvdoc/2.3.2/html/index.html)
+
+- [教程](http://blog.csdn.net/column/details/opencv-tutorial.html)
