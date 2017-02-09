@@ -1,4 +1,8 @@
-python是数据处理的利器，你可以在此[网站](https://www.dataquest.io/learn)上进行相应的学习
+python是数据处理的利器，你可以在下列网站上进行相应的学习
+
+- [kaggle](https://www.kaggle.com)
+
+- [dataquest](https://www.dataquest.io/learn)
 
 ## MySQLdb
 
