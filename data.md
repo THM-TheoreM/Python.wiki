@@ -156,8 +156,10 @@ opencv用于视频，图像处理
 
 ### 学习资料
 
-- [python英文文档](http://opencv-python-tutroals.readthedocs.io/en/latest)
+- [英文文档](http://docs.opencv.org/3.0-beta/index.html)
 
 - [中文文档](http://www.opencv.org.cn/opencvdoc/2.3.2/html/index.html)
+
+- [python英文文档](http://opencv-python-tutroals.readthedocs.io/en/latest)
 
 - [教程](http://blog.csdn.net/column/details/opencv-tutorial.html)
